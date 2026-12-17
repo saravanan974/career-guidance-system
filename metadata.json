@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinder — AI Career Guidance System",
+  "description": "An AI-based career guidance platform for college students with personalized career matching, skill-gap analysis, course suggestions, learning roadmaps, and an admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
